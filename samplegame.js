@@ -1,5 +1,5 @@
 /*
-sample.js: light-cycles game
+samplegame.js: light-cycles game
 */
 
 function game(link, side, area, name="sample") {
