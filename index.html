@@ -22,7 +22,8 @@
   connected=(l,s)=>{L=l;I=s;L.sys=onsys;if(typeof game=="function"){M=gname(game)||"";A=game.toString()}X.value=A;refresh();show(cs);en(P)};
 N.onchange=()=>X.value=N.value==M?A:localStorage[N.value]||X.value;
 H.onclick=()=>{en();show(hs);handshake(hs).then(r=>connected(r.link,r.side)).catch(e=>{alert("Handshake error: "+e.message);show(0);en(H)})};
-P.onclick=()=>{let s=X.value;load(s,(g,e)=>{if(!g)return alert("Failed to load game code: "+e.message);L.send({sys:"load",code:s});save(s,g.fn);(e=start(g))&&(goback(1),alert("Error running game: "+e.message))})};
+P.onclick=()=>{let s=X.value,cur=N.value;if(!s&&cur&&cur!=M&&cur in localStorage){delete localStorage[cur];refresh();X.value=N.value==M?A:localStorage[N.value]||"";return}
+  load(s,(g,e)=>{if(!g)return alert("Failed to load game code: "+e.message);L.send({sys:"load",code:s});save(s,g.fn);(e=start(g))&&(goback(1),alert("Error running game: "+e.message))})};
 K.onclick=()=>goback(1);
 H.oncontextmenu=()=>(H.disabled||connected({send(){},on(){},ready(f){f()},reset(){}},"a"),!1);
 en(H);
