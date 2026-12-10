@@ -15,7 +15,7 @@ After the camera/barcode `Handshake`, optionally paste your own game into the ap
 
 ---
 
-**No server. No external dependencies**  
+**No external dependencies**  
 
 The source-code fits on a 3x5 card (excludes sample game)  
 
