@@ -13,6 +13,8 @@ After the camera/barcode `Handshake`, optionally paste your own game into the ap
 
 [Try It](https://bacionejs.github.io/multiplayer) (includes sample game 🎮)
 
+Tip: paste `samplegame.js` into an AI to generate a different game.
+
 ---
 
 **No external dependencies**  
@@ -24,5 +26,5 @@ The source-code fits on a 3x5 card (excludes sample game)
 ---
 
 > [!WARNING]
-> This project is an experimental proof of concept rather than a production application, designed with **no security in mind, assuming two trusted family members sitting on the couch at home on the same hotspot** to quickly whip up a small game and play head-to-head without setting up a custom local game server. Tip: paste `samplegame.js` into an AI to generate a different game you can paste in right away. **Only run code you trust**, since your little brother could paste a script that messes with your stuff. I encourage you to fork the repo and add security features, but for real multi-user or untrusted isolation you might as well create a traditional game server.
+> This project is an experimental proof of concept, designed with **no security in mind, assuming two trusted family members sitting on the couch at home on the same hotspot. Only run code you trust**, since your little brother could paste a script that messes with your stuff. I encourage you to fork the repo and add security features, but for real multi-user or untrusted isolation you might as well create a traditional game server.
 > 
