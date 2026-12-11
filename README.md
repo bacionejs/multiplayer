@@ -26,5 +26,5 @@ The source-code fits on a 3x5 card (excludes sample game)
 ---
 
 > [!WARNING]
-> This project is an experimental proof of concept, designed with **no security in mind, assuming two trusted family members sitting on the couch at home on the same hotspot. Only run code you trust**, since your little brother could paste a script that messes with your stuff. I encourage you to fork the repo and add security features, but for real multi-user or untrusted isolation you might as well create a traditional game server.
+> This project is designed with **no security in mind, assuming two trusted family members sitting on the couch at home on the same hotspot**. I encourage you to fork the repo and add security features, but for real multi-user or untrusted isolation you might as well create a traditional game server.
 > 
