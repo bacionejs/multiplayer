@@ -13,7 +13,7 @@ After the camera/barcode `Handshake`, optionally paste your own game into the ap
 
 [Try It](https://bacionejs.github.io/multiplayer) (includes sample game 🎮)
 
-Tip: paste `samplegame.js` into an AI to generate a different game
+Tip: give `samplegame.js` to an AI to generate a different game
 
 ---
 
