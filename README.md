@@ -3,7 +3,7 @@
 
 **Serverless multiplayer via webrtc/camera/barcode (*no* signal/stun/turn servers)**  
 
-This project is mainly about the serverless technique used and the sample game merely provides an end-to-end explanation  
+🚨 This project is designed with no security in mind, assuming two trusted family members sitting on the couch at home on the same hotspot and is mainly about the serverless technique used and the sample game merely provides an end-to-end explanation  
 
 ---
 
@@ -24,7 +24,3 @@ The source-code fits on a 3x5 card (excludes sample game)
 <a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/multiplayer/main/index.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/ca89fb14-d733-4852-845c-2bdf1c71ddb9" /></a>
 
 ---
-
-> [!WARNING]
-> This project is designed with **no security in mind, assuming two trusted family members sitting on the couch at home on the same hotspot**. I encourage you to fork the repo and add security features, but for real multi-user or untrusted isolation you might as well create a traditional game server.
-> 
