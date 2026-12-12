@@ -3,7 +3,7 @@
 
 **Serverless multiplayer via webrtc/camera/barcode (*no* signal/stun/turn servers)**  
 
-🚨 This project is designed with no security in mind, assuming two trusted family members sitting on the couch at home on the same hotspot and is mainly about the serverless technique used and the sample game merely provides an end-to-end explanation  
+🚨 This project is designed with no security in mind, assuming two trusted family members sitting on a couch at home on the same hotspot and is mainly about the serverless technique used and the sample game merely provides an end-to-end explanation  
 
 ---
 
