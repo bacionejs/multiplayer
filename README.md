@@ -9,9 +9,11 @@
 
 **Needs two Android Chrome phones on the same hotspot**  
 
-💡 After the camera/barcode `Handshake`, optionally paste your own game into the app and `Play` head-to-head with your family at home. Give `samplegame.js` to an AI to generate a different game.  
+💡 Give `samplegame.js` to an AI to generate a different game and after the camera/barcode `Handshake`, paste it into the app to `Play` head-to-head with your family.  
 
-[Try It](https://bacionejs.github.io/multiplayer) (includes sample game 🎮)
+---
+
+🕹️ [Try It](https://bacionejs.github.io/multiplayer) (includes sample game)
 
 ---
 
