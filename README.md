@@ -19,7 +19,7 @@
 
 **No external dependencies**  
 
-The source-code fits on a 3x5 card (excludes sample game)  
+📄 The source-code fits on a 3x5 card (excludes sample game)  
 
 <a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/multiplayer/main/index.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/ca89fb14-d733-4852-845c-2bdf1c71ddb9" /></a>
 
