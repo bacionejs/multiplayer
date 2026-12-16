@@ -9,7 +9,7 @@
 
 **Needs two Android Chrome phones on the same hotspot**  
 
-💡 Give `samplegame.js` to an AI to generate a different game and after the camera/barcode `Handshake`, paste it into the app to `Play` head-to-head with your family.  
+Give `samplegame.js` to an AI to generate a different game and after the camera/barcode `Handshake`, paste it into the app to `Play` head-to-head with your family.  
 
 ---
 
