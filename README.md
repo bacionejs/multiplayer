@@ -11,8 +11,6 @@
 
 Give `samplegame.js` to an AI to generate a different game and after the camera/barcode `Handshake`, paste it into the app to `Play` head-to-head with your family.  
 
----
-
 [Try It](https://bacionejs.github.io/multiplayer) (includes sample game)
 
 ---
